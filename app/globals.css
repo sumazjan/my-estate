@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-estate-green: #1b4332;
+  --color-estate-gold: #d4af37;
+}
+
+body {
+  background-color: white;
+}
